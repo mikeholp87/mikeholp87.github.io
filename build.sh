@@ -238,8 +238,6 @@ printf '%s\n' "$page" >_site/index.html
 	echo '<?xml version="1.0" encoding="UTF-8"?>'
 	echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
 	echo "<url><loc>https://$owner.github.io/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>"
-	echo "<url><loc>https://$owner.github.io/#featured</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>"
-	echo "<url><loc>https://$owner.github.io/#faq</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>"
 	jq -r --arg host "https://$owner.github.io" '
 		to_entries[]
 		| "<url><loc>\(.value)</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>"
