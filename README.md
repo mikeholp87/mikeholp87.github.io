@@ -1,29 +1,41 @@
 # Mike Holp: open source projects
 
-I build free, open source desktop apps and tools, mostly for Linux, and share how I build them on
-[AI Automation Station](https://www.ai-automation-station.com/) with video builds and written guides.
+I build free, open source desktop apps and tools, mostly for Linux and Windows, and share how I
+build them on [AI Automation Station](https://www.ai-automation-station.com/) with video builds and
+written guides.
 
-This repository powers [mikeholp87.github.io](https://mikeholp87.github.io/), a project hub that
-lists everything below and rebuilds daily.
+This repository powers [mikeholp87.github.io](https://mikeholp87.github.io/), a search-optimized
+project hub that features the strongest apps first, answers common discovery questions, publishes
+`llms.txt` for AI crawlers, and rebuilds daily from my public repositories.
+
+## What the homepage optimizes for
+
+- **Featured apps** with screenshots and keyword-rich blurbs (Luma Launcher, Restic GUI, disk usage
+  analyzer, software updater, Tasky, Aegis VPN)
+- **FAQ + JSON-LD** so search and AI assistants can cite clear answers
+- **Signed apt install** path above the fold for Debian and Ubuntu users
+- **Curated project grid** that hides starter templates and meta repos
+- **`sitemap.xml`**, **`robots.txt`**, and **`llms.txt`** at the site root
 
 ## Desktop apps
 
-Each app has a project page, and most run an interactive demo on sample data right in the page header.
+Each app has a project page. Most include interactive demos or screenshots on the page.
 
 | Project | What it is | Platforms | Links |
 | --- | --- | --- | --- |
 | **Tasky** | Fast, private task manager and system monitor. Live graphs, process control, benchmarks, no telemetry. | Linux, Windows | [Site](https://mikeholp87.github.io/Tasky/) · [Code](https://github.com/mikeholp87/Tasky) |
 | **Luma Launcher** | Keyboard-driven application launcher with fuzzy search, favorites, a calculator and web search. | Linux, Windows preview | [Site](https://mikeholp87.github.io/Luma-Launcher/) · [Code](https://github.com/mikeholp87/Luma-Launcher) |
 | **Restic Studio** | Native GTK 4 backup and restore app for Restic. Encrypted backups to local folders and external drives. Early preview. | Linux | [Site](https://mikeholp87.github.io/Restic-Studio/) · [Code](https://github.com/mikeholp87/Restic-Studio) |
+| **Disk Atlas** | Disk usage analyzer with sunburst and treemap views, largest files and read-only scans. Early build. | Linux | [Site](https://mikeholp87.github.io/disk-atlas/) · [Code](https://github.com/mikeholp87/disk-atlas) |
 | **Strata Editor** | Native C++20 and Qt 6 editor for text, code, Markdown and formatted HTML. Offline, no telemetry. | Linux | [Site](https://mikeholp87.github.io/strata-editor/) · [Code](https://github.com/mikeholp87/strata-editor) |
 | **Update Forge** | Software updater that finds outdated apps and updates them through WinGet, apt, Flatpak and more. No accounts. | Windows 11, Linux | [Site](https://mikeholp87.github.io/update-forge/) · [Code](https://github.com/mikeholp87/update-forge) |
 | **Aegis VPN** | WireGuard client with a verified kill switch and DNS and IPv6 leak checks. Bring your own server. Pre-alpha. | Linux, Windows in progress | [Site](https://mikeholp87.github.io/aegis-vpn/) · [Code](https://github.com/mikeholp87/aegis-vpn) |
-| **Disk Atlas** | Disk usage analyzer with sunburst and treemap views, largest files and read-only scans. Early build. | Linux | [Site](https://mikeholp87.github.io/disk-atlas/) · [Code](https://github.com/mikeholp87/disk-atlas) |
+| **LedgerFlow** | Private, offline-first budgeting and double-entry bookkeeping. Encrypted vault, no account, no telemetry. | Linux, Windows | [Site](https://mikeholp87.github.io/ledgerflow/) · [Code](https://github.com/mikeholp87/ledgerflow) |
 | **ExtentPilot** | Read-only file extent and fragmentation analyzer using FIEMAP. Early build. | Linux | [Site](https://mikeholp87.github.io/defrag-hdd-linux/) · [Code](https://github.com/mikeholp87/defrag-hdd-linux) |
-| **msi-control-linux** | Hardware and power monitor for MSI NUC mini PCs: sensors, CPU and GPU state, power, NVMe health. Read-only. | Linux | [Code](https://github.com/mikeholp87/msi-control-linux) |
+| **msi-control-linux** | Hardware and power monitor for MSI NUC mini PCs: sensors, CPU and GPU state, power, NVMe health. Read-only. | Linux | [Site](https://mikeholp87.github.io/msi-control-linux/) · [Code](https://github.com/mikeholp87/msi-control-linux) |
 
-Tasky, Luma Launcher, Restic Studio and Strata Editor install from my signed apt repository. See the
-[apt page](https://mikeholp87.github.io/apt/) for the steps that add it.
+Tasky, Luma Launcher, Restic Studio, Update Forge and Strata Editor install from the signed apt
+repository. See the [apt page](https://mikeholp87.github.io/apt/) for the steps that add it.
 
 ## Tools and infrastructure
 
@@ -58,12 +70,20 @@ Tasky, Luma Launcher, Restic Studio and Strata Editor install from my signed apt
 
 </details>
 
+## Build locally
+
+```bash
+# Needs GitHub CLI authenticated enough to read public user repos, plus jq and curl.
+bash build.sh
+# Output lands in _site/
+python3 -m http.server 4173 --directory _site
+```
+
 ## Links
 
 - Website and build videos: [ai-automation-station.com](https://www.ai-automation-station.com/)
 - Project hub: [mikeholp87.github.io](https://mikeholp87.github.io/)
 - All repositories: [github.com/mikeholp87](https://github.com/mikeholp87?tab=repositories)
 
-Most projects are MIT licensed. Aegis VPN is MIT or Apache-2.0. The list covers my public
-repositories as of November 23, 2026; the [hub page](https://mikeholp87.github.io/) always has the
-current set.
+Most projects are MIT licensed. Aegis VPN is MIT or Apache-2.0. The hub page always has the current
+public set.
