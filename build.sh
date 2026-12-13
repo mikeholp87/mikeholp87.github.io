@@ -264,6 +264,9 @@ Mike Holp builds free desktop utilities in Rust, Tauri, GTK4, Qt and C#, documen
 - [Strata Editor](https://mikeholp87.github.io/strata-editor/): native Markdown and code editor (C++20 / Qt 6)
 - [LedgerFlow](https://mikeholp87.github.io/ledgerflow/): offline-first budgeting for Linux and Windows
 
+## Tools
+- [Shortify](https://mikeholp87.github.io/shortify/): free AI clipper that turns long videos into vertical YouTube Shorts and TikToks with face tracking and captions
+
 ## Install
 - [Apt repository](https://mikeholp87.github.io/apt/): signed packages for Tasky, Luma Launcher, Update Forge, Strata Editor and Restic Studio
 

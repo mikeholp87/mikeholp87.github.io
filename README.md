@@ -41,6 +41,7 @@ repository. See the [apt page](https://mikeholp87.github.io/apt/) for the steps 
 
 | Project | What it is |
 | --- | --- |
+| [Shortify](https://mikeholp87.github.io/shortify/) | Free AI clipper that turns long videos into vertical 9:16 YouTube Shorts, Reels and TikToks with face tracking and word-highlight captions. One Python script and agent skill. |
 | [apt](https://github.com/mikeholp87/apt) | Signed apt repository for Tasky, Luma Launcher, Restic Studio and more Linux apps. Add it once, then `apt install` and `apt upgrade`. |
 | [herdr-mods](https://github.com/mikeholp87/herdr-mods) | Custom mods for the Herdr desktop app, including a status bar readout of Codex and Claude Code plan usage. |
 
